@@ -7,7 +7,7 @@
 }
 
 body {
-  background-image: url("./bg_red.jpg");
+  background-image: url("/bg_red.jpg");
   display: flex;
   align-items: center;
   justify-content: center;
